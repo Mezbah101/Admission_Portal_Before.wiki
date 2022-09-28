@@ -1,1 +1,1 @@
-Welcome to the Admission_Portal_Before wiki!
+We will create an online admission portal(before) for a university. Where students will be able to apply for that university admission through online. 
