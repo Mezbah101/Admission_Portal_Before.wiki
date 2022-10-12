@@ -1,4 +1,6 @@
+
 Date/Location: 26/09/2022, CR-602
+
 Attendees: Sadia Nitu(SN), Md. Tamim Iqbal( MT), Shadman Faiad(SF), Mezabah Ahmed Mehedi (MM), Rabaya Akhter Trisha(RT)
 Start Time: [11.30 am]
 End Time: [12.40 pm]
